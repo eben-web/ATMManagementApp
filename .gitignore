@@ -1,0 +1,15 @@
+﻿.gradle/
+.idea/
+.vscode/
+build/
+**/build/
+local.properties
+*.log
+hs_err_pid*
+replay_pid*
+*.iml
+.DS_Store
+
+MainActivity_backup.java
+
+MainActivity_backup.java

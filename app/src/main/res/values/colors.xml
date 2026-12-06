@@ -1,0 +1,10 @@
+<resources>
+    <color name="navy">#142F6B</color>
+    <color name="gold">#D6A642</color>
+    <color name="white">#FFFFFF</color>
+    <color name="background">#F4F6FA</color>
+    <color name="text_dark">#17243B</color>
+    <color name="text_secondary">#68758A</color>
+    <color name="success">#168F5B</color>
+    <color name="danger">#CD3C46</color>
+</resources>
